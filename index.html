@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag & Drop File Uploader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📁 Drag & Drop File Uploader</h1>
+        <p class="subtitle">Upload your images with ease</p>
+        
+        
+        <div class="drop-zone" id="dropZone">
+            <div class="drop-zone-content">
+                <div class="upload-icon">📤</div>
+                <p class="drop-text">Drag & Drop your images here</p>
+                <p class="or-text">or</p>
+                <label class="browse-btn">
+                    Browse Files
+                    <input type="file" id="fileInput" accept="image/jpeg,image/png,image/gif" multiple hidden>
+                </label>
+                <p class="file-types">Allowed: JPG, PNG, GIF</p>
+            </div>
+        </div>
+        
+        
+        <div class="error-message" id="errorMessage"></div>
+        
+        
+        <div class="progress-container" id="progressContainer">
+            <div class="progress-info">
+                <span id="fileName">Uploading...</span>
+                <span id="progressPercent">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+        
+        
+        <div class="gallery-section" id="gallerySection">
+            <div class="gallery-header">
+                <h2>📷 Uploaded Images</h2>
+                <button class="clear-all-btn" id="clearAllBtn">Clear All</button>
+            </div>
+            <div class="gallery" id="gallery"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
